@@ -1,0 +1,7 @@
+trip	leg	route	from	to	depart	arrive
+overnight	2	N3	rail-west	museum	D1@00:11	D1@00:29
+overnight	1	N1	harbor	rail-east	D0@23:36	D0@23:57
+rush	1	L14	university	central	D0@08:00	D0@08:19
+rush	2	R5	central	tower	D0@08:21	D0@08:32
+unknown	1	L2	park	rail-west	D0@09:47	D0@10:01
+unknown	2	R6	rail-east	clinic	D0@10:30	D0@10:48

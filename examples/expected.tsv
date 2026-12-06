@@ -1,0 +1,4 @@
+trip	from_leg	to_leg	from_route	to_route	gap_min	walk_min	buffer_min	slack_min	status
+overnight	1	2	N1	N3	14	8	3	3	OK
+rush	1	2	L14	R5	2	0	3	-1	MISSED
+unknown	1	2	L2	R6	29		3		NO_WALK
